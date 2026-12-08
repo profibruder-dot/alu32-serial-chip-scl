@@ -1,0 +1,9 @@
+2026-11-26 16:17:50 +0530: Starting running SCL C1D Klayout LVS runset on OS0202_alu32_serial_top_26112026_v0.gds with top cell OS0202
+2026-11-26 16:17:50 +0530: deep mode is enabled.
+2026-11-26 16:17:50 +0530: Netlist file: OS0202.cdl
+2026-11-26 16:17:50 +0530: Extracted netlist file: OS0202_extracted.cir
+2026-11-26 16:17:50 +0530: Final report: OS0202.lvsdb
+2026-11-26 16:17:54 +0530: LVS Total Run time 4.422824 seconds
+2026-11-26 16:17:54 +0530: ==========================================
+2026-11-26 16:17:54 +0530: INFO : Congratulations! Netlists match.
+2026-11-26 16:17:54 +0530: ==========================================

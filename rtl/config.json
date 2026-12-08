@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "alu32_scl",
+    "DESIGN_TOP_CELL_NAME": "alu32_serial_top",
+    "DIE_AREA": "0 0 2340 2340",
+    "CORE_AREA": "120 120 2220 2220",
+    "CLOCK_PERIOD": 150,
+    "CLOCK_PORT": "clk",
+    "CLOCK_NET": "ref::$CLOCK_PORT",
+    "RUN_CTS": true,
+    "PL_TARGET_DENSITY": 0.52,
+    "FP_PIN_ORDER_CFG": "dir::pin_order.cfg",
+    "FP_PDN_SKIPTRIM": true
+}

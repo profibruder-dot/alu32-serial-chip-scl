@@ -1,0 +1,14 @@
+OS0202 - alu32_serial_top - SCL 0.8 um CP8D open-source shuttle (NIELIT / eChipHub)
+Submitted: 27 Nov 2026 (deadline 30 Nov 2026)
+
+FILE: OS0202_alu32_serial_top_26112026_v0.gds   size: 1831948 bytes   md5: 1f18582e59e870cadfdd2ee9e0da130c
+Top cell: OS0202 (case sensitive).  Origin (0,0).  Database unit 0.001 um.  Layout grid 0.005 um.
+Die: 3000 x 3000 um (3 mm x 3 mm frame3mmx3mm, 28 pads, 28-pin CoB DIP).  X 0..3000  Y 0..3000
+Core alu32_serial_top: 2312.1 x 2273.1 um at (343.95, 363.45).  Silicon-number block: 270 x 60 um at (2000, 320), unedited as issued.
+Pads: PAD1 shift_en, PAD2 rst_n, PAD4 clk, PAD24 sdi (inputs, SPAD00); PAD23 sdo (output, OTPD02); 2 x PVDD01, 2 x PVSS01; others unconnected.
+Clock sign-off: 150 ns (6.67 MHz). Setup slack +36.73 ns (max lib), hold +0.80 ns (min lib).
+Checks: DRC 0 violations (cp8d_drc.drc md5 3419ab268a1b7031eb13d81662cc93a0); LVS netlists match (lvs.lylvs md5 8c64ef47d6afb808f5d97498793742c0).
+Simulation: pre-layout 3881 checks 0 errors; post-layout gate-level with SDF 321 checks 0 errors (routed netlist, before the manual Boron/Metal2 edits).
+Tools: Ubuntu 24.04.5, OpenLane 1.0.2, OpenROAD 26Q4-572-g0e9ae8c4fd, Yosys 0.9, KLayout 0.30.5, Icarus Verilog.
+Notes: off-grid vertices exist only inside SCL-supplied frame, pad and Silicon-number-block cells (unmodified).
+Key DRC rules (um): Metal1 width 1.7 / space 1.2; Metal2 width 2.0 / space 1.4; via 1.5 x 1.5, space 1.5; Poly width 0.8; Ndiff/Pdiff width 2.0, space 1.5; Nwell width 4.0, space 7.0; contact 1.2 x 1.2, space 1.0; pad window min 90 x 90; pad to pad 100.

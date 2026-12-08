@@ -1,0 +1,28 @@
+nohup: ignoring input
+
+============================================================================
+ Please verify that the displayed path/variables match with actual settings.
+============================================================================
+
+================== DESIGN RELATED VARIABLES ==============================
+ DESIGN_DIR               : /home/echiphub/OpenLane/designs/project_scl_cp8d/alu32
+ DESIGN_NAME              : alu32_scl.v
+ DESIGN_TOP_CELL_NAME     : alu32_serial_top
+ SYNTHESIS_NETLIST_NAME   : alu32_scl_sys.v.v
+
+================== SCL cp8d RELATED VARIABLES ==============================
+ HOME:          /home/echiphub
+ MY_DTECH_DIR_PATH        : /home/echiphub/my_dtech_cp8d
+ PDK_ROOT                 : /home/echiphub/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks
+ PDK                      : scl_cp8d
+ OPENLANE_PATH            : /home/echiphub/OpenLane
+ KLAYOUT_PATH             : /home/echiphub/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/klayout
+============================================================================
+
+checks=3881 errors=0
+PASS: alu32_serial_top
+
+GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+
+Error opening  .vcd file '*.vcd'.
+Why: No such file or directory
